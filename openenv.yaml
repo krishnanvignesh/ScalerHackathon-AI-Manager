@@ -1,0 +1,20 @@
+name: multi_agent_task_delegation
+version: 1.0
+
+entrypoint: server.main:app
+
+observation_space:
+  tasks: list
+  workers: dict
+  completed: list
+  step: int
+
+action_space:
+  assignments: list
+
+reward_range: [0.0, 1.0]
+
+tasks:
+  - easy
+  - medium
+  - hard
